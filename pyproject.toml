@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shelob"
+version = "0.1.0"
+description = "Surface-code compiler: QASM -> simplified ZX -> multi-qubit lattice surgery schedules"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Paige Raun" },
+    { name = "Mattias Ehatamm" },
+    { name = "Runzhou Tao" },
+]
+requires-python = ">=3.11"
+# Lower bounds are the versions the results in the paper were produced with.
+# pyzx is the load-bearing pin: it runs the ZX reduction (--zx-simp; teleport_reduce
+# by default) and full_reduce is half of the equivalence proof, so a behaviour change
+# there silently changes every compiled schedule.
+dependencies = [
+    "pyzx>=0.10,<0.11",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+# The benchmark GENERATORS only (gen_mqt_bench, qasm_to_clifford_t). Kept out
+# of the core deps: compiling and routing never import qiskit, and the shipped
+# benchmarks/mqt corpus already contains the generated circuits.
+bench = ["qiskit>=2.4", "mqt.bench"]
+# The external geometry judge (postprocess.verify_tqec, shelob-verify-tqec). Nothing
+# else imports tqec. tqec 0.2.0 pins numpy<2.3: install it where that already holds,
+# never into an environment whose numpy it would downgrade.
+verify-tqec = ["tqec==0.2.0"]
+
+[project.scripts]
+shelob = "shelob.controller.main:main"
+shelob-view = "shelob.visualize.schedule_viewer:main"
+shelob-view3d = "shelob.visualize.schedule_viewer_3d:main"
+shelob-sweep = "shelob.helpers.run_optimization_tests:main"
+shelob-placement-sweep = "shelob.helpers.run_placement_tests:main"
+shelob-chart = "shelob.helpers.visualize_optimization_data:main"
+shelob-verify = "shelob.postprocess.verify_zx:main"
+shelob-verify-tqec = "shelob.postprocess.verify_tqec:main"
+
+[project.urls]
+Repository = "https://github.com/VerifiedQC/Shelob"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["shelob*"]
+

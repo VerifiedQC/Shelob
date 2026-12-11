@@ -1,0 +1,13 @@
+OPENQASM 2.0;
+include "qelib1.inc";
+qreg cin[1];
+qreg a[1];
+qreg b[1];
+qreg cout[1];
+cx a[0],b[0];
+cx a[0],cin[0];
+ccx cin[0],b[0],a[0];
+cx a[0],cout[0];
+ccx cin[0],b[0],a[0];
+cx a[0],cin[0];
+cx cin[0],b[0];

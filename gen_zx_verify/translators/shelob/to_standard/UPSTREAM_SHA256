@@ -1,0 +1,70 @@
+{
+ "helpers/chip_object.py": {
+  "upstream": "5b38f9aca5fce0061fa67293c916d119374213915666753f027968f9c64d7455",
+  "vendored": "5b38f9aca5fce0061fa67293c916d119374213915666753f027968f9c64d7455"
+ },
+ "helpers/initialize_chip.py": {
+  "upstream": "067a368447ebc7018a83d98dcef9e9533c78da20cf32032200b484dcbcfd42f8",
+  "vendored": "067a368447ebc7018a83d98dcef9e9533c78da20cf32032200b484dcbcfd42f8"
+ },
+ "helpers/routing_helper.py": {
+  "upstream": "d70fd81d05eb602f81f662a04e3c83680ea478d22fa06e6cc8761a760cf92f45",
+  "vendored": "b6db595d17ddbd4c4f797129482553d073f768e92994bc5f72fe5688e4c0e8e2"
+ },
+ "helpers/stats.py": {
+  "upstream": "229e05c72ac0fbd91f84cfea14e9aceefd02d49f55405c163614ffbac2dfa0ea",
+  "vendored": "73822a789c7e5c61c0812d6b390fb8e00572455da941f904febbd88eb0189747"
+ },
+ "postprocess/schedule_doc.py": {
+  "upstream": "f61a802fd340c9ae85b2b3d1a2f2f99dd6defe8bc962a30c77a4b119cfdb1bb6",
+  "vendored": "12a056f9998a959077aeb8ef5603dc44ed9a0e131ddb44fd91ecd79042fdc0d8"
+ },
+ "routing/births.py": {
+  "upstream": "e14fc1facddc73d975cfae92b18e0441aa799157c228d9f9f0727b96192bc150",
+  "vendored": "530cb6fcfd1fa5995bcc60655e0554ce1ce52bcaf89807ec73287dc6222301b0"
+ },
+ "routing/cell_tags.py": {
+  "upstream": "97949d7859c8d8397b6fbec7226a5b8712cd57f26a309354dda20178321094d8",
+  "vendored": "97949d7859c8d8397b6fbec7226a5b8712cd57f26a309354dda20178321094d8"
+ },
+ "routing/record_names.py": {
+  "upstream": "9691a08fb6dc3e5892cf2692bbb9ad83baf584cf899c39ddbb294644272f31cc",
+  "vendored": "9691a08fb6dc3e5892cf2692bbb9ad83baf584cf899c39ddbb294644272f31cc"
+ },
+ "routing/routing_schedule.py": {
+  "upstream": "ee69acca7cf2f45f40497567bd4bf8040e2763bc9b29f9e3cdd065f16f417ccf",
+  "vendored": "bb001c0cd4ebfa3d1a2ec038d23107889e23759b7e06a7e583162b5ce2f7915d"
+ },
+ "routing/spider_schedule.py": {
+  "upstream": "a1553dd8253fab4b3944aa6c0fa9280f326efa7ae2e2aa962d7a3095d3f8c09b",
+  "vendored": "0d223db45becef3c547e1597d820cdb941b54e2c7b1066fded86ee7bebaeedfd"
+ },
+ "settings.py": {
+  "upstream": "aefc7f71929a665b6fc7f4059ab85f5c0076848ca1a62b4170b6350465380584",
+  "vendored": "aefc7f71929a665b6fc7f4059ab85f5c0076848ca1a62b4170b6350465380584"
+ },
+ "translation/fixup_reads.py": {
+  "upstream": "9d56c3b776e1579131399db80239a0c5cf4fa121be1e05597df34ab45635631c",
+  "vendored": "0e2aa53289455c504c118d92e20abafd828768e326b73c06e8fcfcba39d1c4cf"
+ },
+ "translation/joint_meas_parse.py": {
+  "upstream": "3357d1cc77b2b0d90acf64b459d88c5d593492c1c5eb2e408f8de5a199a6d6d4",
+  "vendored": "3357d1cc77b2b0d90acf64b459d88c5d593492c1c5eb2e408f8de5a199a6d6d4"
+ },
+ "translation/lives.py": {
+  "upstream": "31347d23051d14b0bae402652716760423024941cfc0a86373068ce3ac39d436",
+  "vendored": "8d1edbf8b902fc08984aa852d90a213bf45f2581631dbac90199f5e4c2598247"
+ },
+ "translation/raw_to_standard.py": {
+  "upstream": "d0994b8d91b61d13fed8ac2c6ce511ccb4e2ef807f6721bdcdfe8d002dbd55cf",
+  "vendored": "385fcf7f569f3b1b05b1638bf784b834eb27badad3369ee40a5dfedf03394d61"
+ },
+ "translation/seams.py": {
+  "upstream": "76df301f3c9f8ee0c2053319be9218dce635084afa34dde525cd03180a815d93",
+  "vendored": "dd332fa6a40a6b6642f287fcba381105c1682162ba2c9214c0678ca92f10a7e5"
+ },
+ "translation/translate_spiders.py": {
+  "upstream": "76535dff6fa61d1e1556d0c8d0c1ae651225ec51eb1b6945cc8cab5189b7a618",
+  "vendored": "b09b852b131559b62c5aecb88bd1587ab0871aae2db2dc6ce611827c9dfcfd58"
+ }
+}

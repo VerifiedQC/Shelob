@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Shelob"
+authors:
+  - family-names: "Raun"
+    given-names: "Paige"
+  - family-names: "Ehatamm"
+    given-names: "Mattias"
+  - family-names: "Tao"
+    given-names: "Runzhou"
+version: 0.1.0
+date-released: 2026-08-18
+license: MIT
+url: "https://github.com/VerifiedQC/Shelob"

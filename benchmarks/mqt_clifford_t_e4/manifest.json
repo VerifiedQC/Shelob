@@ -1,0 +1,865 @@
+{
+  "translated": [
+    {
+      "file": "ae_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 310,
+      "gates_out": 16545,
+      "cx": 102,
+      "t_like": 6232,
+      "inexact_rotations": 137,
+      "exact": false
+    },
+    {
+      "file": "ae_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 434,
+      "gates_out": 24120,
+      "cx": 147,
+      "t_like": 9081,
+      "inexact_rotations": 200,
+      "exact": false
+    },
+    {
+      "file": "ae_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 740,
+      "gates_out": 43298,
+      "cx": 261,
+      "t_like": 16416,
+      "inexact_rotations": 362,
+      "exact": false
+    },
+    {
+      "file": "ae_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 1129,
+      "gates_out": 67419,
+      "cx": 407,
+      "t_like": 25640,
+      "inexact_rotations": 572,
+      "exact": false
+    },
+    {
+      "file": "ae_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 2767,
+      "gates_out": 167758,
+      "cx": 1037,
+      "t_like": 64001,
+      "inexact_rotations": 1490,
+      "exact": false
+    },
+    {
+      "file": "ae_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 206,
+      "gates_out": 10430,
+      "cx": 65,
+      "t_like": 3933,
+      "inexact_rotations": 86,
+      "exact": false
+    },
+    {
+      "file": "cdkm_ripple_carry_adder_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 25,
+      "gates_out": 137,
+      "cx": 65,
+      "t_like": 56,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "cdkm_ripple_carry_adder_indep_14.qasm",
+      "qubits": 14,
+      "gates_in": 37,
+      "gates_out": 205,
+      "cx": 97,
+      "t_like": 84,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "cdkm_ripple_carry_adder_indep_18.qasm",
+      "qubits": 18,
+      "gates_in": 49,
+      "gates_out": 273,
+      "cx": 129,
+      "t_like": 112,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "cdkm_ripple_carry_adder_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 55,
+      "gates_out": 307,
+      "cx": 145,
+      "t_like": 126,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "cdkm_ripple_carry_adder_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 19,
+      "gates_out": 103,
+      "cx": 49,
+      "t_like": 42,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "draper_qft_adder_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 181,
+      "gates_out": 6600,
+      "cx": 70,
+      "t_like": 2529,
+      "inexact_rotations": 54,
+      "exact": false
+    },
+    {
+      "file": "draper_qft_adder_indep_14.qasm",
+      "qubits": 14,
+      "gates_in": 358,
+      "gates_out": 16144,
+      "cx": 140,
+      "t_like": 6210,
+      "inexact_rotations": 135,
+      "exact": false
+    },
+    {
+      "file": "draper_qft_adder_indep_18.qasm",
+      "qubits": 18,
+      "gates_in": 595,
+      "gates_out": 30022,
+      "cx": 234,
+      "t_like": 11493,
+      "inexact_rotations": 252,
+      "exact": false
+    },
+    {
+      "file": "draper_qft_adder_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 736,
+      "gates_out": 38519,
+      "cx": 290,
+      "t_like": 14733,
+      "inexact_rotations": 324,
+      "exact": false
+    },
+    {
+      "file": "draper_qft_adder_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 115,
+      "gates_out": 3391,
+      "cx": 44,
+      "t_like": 1296,
+      "inexact_rotations": 27,
+      "exact": false
+    },
+    {
+      "file": "grover_indep_7.qasm",
+      "qubits": 7,
+      "gates_in": 2475,
+      "gates_out": 85264,
+      "cx": 1092,
+      "t_like": 32330,
+      "inexact_rotations": 654,
+      "exact": false
+    },
+    {
+      "file": "grover_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 5136,
+      "gates_out": 149667,
+      "cx": 2192,
+      "t_like": 56792,
+      "inexact_rotations": 1144,
+      "exact": false
+    },
+    {
+      "file": "half_adder_indep_13.qasm",
+      "qubits": 13,
+      "gates_in": 147,
+      "gates_out": 6080,
+      "cx": 135,
+      "t_like": 2282,
+      "inexact_rotations": 45,
+      "exact": false
+    },
+    {
+      "file": "half_adder_indep_17.qasm",
+      "qubits": 17,
+      "gates_in": 237,
+      "gates_out": 10093,
+      "cx": 199,
+      "t_like": 3780,
+      "inexact_rotations": 75,
+      "exact": false
+    },
+    {
+      "file": "half_adder_indep_19.qasm",
+      "qubits": 19,
+      "gates_in": 371,
+      "gates_out": 12724,
+      "cx": 265,
+      "t_like": 4755,
+      "inexact_rotations": 94,
+      "exact": false
+    },
+    {
+      "file": "half_adder_indep_7.qasm",
+      "qubits": 7,
+      "gates_in": 17,
+      "gates_out": 87,
+      "cx": 40,
+      "t_like": 35,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "half_adder_indep_9.qasm",
+      "qubits": 9,
+      "gates_in": 57,
+      "gates_out": 2067,
+      "cx": 71,
+      "t_like": 784,
+      "inexact_rotations": 15,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 429,
+      "gates_out": 21053,
+      "cx": 172,
+      "t_like": 8026,
+      "inexact_rotations": 176,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 636,
+      "gates_out": 33122,
+      "cx": 255,
+      "t_like": 12628,
+      "inexact_rotations": 278,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 1170,
+      "gates_out": 65948,
+      "cx": 469,
+      "t_like": 25162,
+      "inexact_rotations": 554,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 1864,
+      "gates_out": 106725,
+      "cx": 747,
+      "t_like": 40849,
+      "inexact_rotations": 926,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 4609,
+      "gates_out": 257523,
+      "cx": 1847,
+      "t_like": 98857,
+      "inexact_rotations": 2441,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_64.qasm",
+      "qubits": 64,
+      "gates_in": 14206,
+      "gates_out": 784869,
+      "cx": 5689,
+      "t_like": 301987,
+      "inexact_rotations": 7049,
+      "exact": false
+    },
+    {
+      "file": "hhl_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 262,
+      "gates_out": 11870,
+      "cx": 105,
+      "t_like": 4528,
+      "inexact_rotations": 98,
+      "exact": false
+    },
+    {
+      "file": "hrs_cumulative_multiplier_indep_13.qasm",
+      "qubits": 13,
+      "gates_in": 957,
+      "gates_out": 51327,
+      "cx": 1170,
+      "t_like": 19623,
+      "inexact_rotations": 378,
+      "exact": false
+    },
+    {
+      "file": "hrs_cumulative_multiplier_indep_17.qasm",
+      "qubits": 17,
+      "gates_in": 1700,
+      "gates_out": 91228,
+      "cx": 2072,
+      "t_like": 34876,
+      "inexact_rotations": 672,
+      "exact": false
+    },
+    {
+      "file": "hrs_cumulative_multiplier_indep_21.qasm",
+      "qubits": 21,
+      "gates_in": 2655,
+      "gates_out": 142525,
+      "cx": 3230,
+      "t_like": 54485,
+      "inexact_rotations": 1050,
+      "exact": false
+    },
+    {
+      "file": "hrs_cumulative_multiplier_indep_9.qasm",
+      "qubits": 9,
+      "gates_in": 426,
+      "gates_out": 22822,
+      "cx": 524,
+      "t_like": 8726,
+      "inexact_rotations": 168,
+      "exact": false
+    },
+    {
+      "file": "ising_model_10.qasm",
+      "qubits": 10,
+      "gates_in": 104,
+      "gates_out": 6481,
+      "cx": 18,
+      "t_like": 2506,
+      "inexact_rotations": 56,
+      "exact": false
+    },
+    {
+      "file": "ising_model_12.qasm",
+      "qubits": 12,
+      "gates_in": 126,
+      "gates_out": 7873,
+      "cx": 22,
+      "t_like": 3046,
+      "inexact_rotations": 68,
+      "exact": false
+    },
+    {
+      "file": "ising_model_14.qasm",
+      "qubits": 14,
+      "gates_in": 148,
+      "gates_out": 9265,
+      "cx": 26,
+      "t_like": 3586,
+      "inexact_rotations": 80,
+      "exact": false
+    },
+    {
+      "file": "ising_model_16.qasm",
+      "qubits": 16,
+      "gates_in": 170,
+      "gates_out": 10657,
+      "cx": 30,
+      "t_like": 4126,
+      "inexact_rotations": 92,
+      "exact": false
+    },
+    {
+      "file": "modular_adder_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 113,
+      "gates_out": 113,
+      "cx": 65,
+      "t_like": 32,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "modular_adder_indep_14.qasm",
+      "qubits": 14,
+      "gates_in": 169,
+      "gates_out": 169,
+      "cx": 97,
+      "t_like": 48,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "modular_adder_indep_18.qasm",
+      "qubits": 18,
+      "gates_in": 225,
+      "gates_out": 225,
+      "cx": 129,
+      "t_like": 64,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "modular_adder_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 253,
+      "gates_out": 253,
+      "cx": 145,
+      "t_like": 72,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "modular_adder_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 120,
+      "gates_out": 3403,
+      "cx": 50,
+      "t_like": 1296,
+      "inexact_rotations": 27,
+      "exact": false
+    },
+    {
+      "file": "multiplier_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 360,
+      "gates_out": 10348,
+      "cx": 374,
+      "t_like": 3996,
+      "inexact_rotations": 75,
+      "exact": false
+    },
+    {
+      "file": "multiplier_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 1569,
+      "gates_out": 81631,
+      "cx": 1772,
+      "t_like": 31141,
+      "inexact_rotations": 603,
+      "exact": false
+    },
+    {
+      "file": "multiplier_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 2547,
+      "gates_out": 131070,
+      "cx": 2894,
+      "t_like": 50013,
+      "inexact_rotations": 967,
+      "exact": false
+    },
+    {
+      "file": "multiplier_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 159,
+      "gates_out": 5806,
+      "cx": 119,
+      "t_like": 2192,
+      "inexact_rotations": 43,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 235,
+      "gates_out": 12761,
+      "cx": 90,
+      "t_like": 4911,
+      "inexact_rotations": 108,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 342,
+      "gates_out": 19492,
+      "cx": 132,
+      "t_like": 7494,
+      "inexact_rotations": 165,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 616,
+      "gates_out": 36515,
+      "cx": 240,
+      "t_like": 14056,
+      "inexact_rotations": 315,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 970,
+      "gates_out": 54223,
+      "cx": 380,
+      "t_like": 20868,
+      "inexact_rotations": 513,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 2182,
+      "gates_out": 107467,
+      "cx": 860,
+      "t_like": 41304,
+      "inexact_rotations": 1197,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_64.qasm",
+      "qubits": 64,
+      "gates_in": 5414,
+      "gates_out": 249451,
+      "cx": 2140,
+      "t_like": 95800,
+      "inexact_rotations": 3021,
+      "exact": false
+    },
+    {
+      "file": "qft_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 148,
+      "gates_out": 7456,
+      "cx": 56,
+      "t_like": 2880,
+      "inexact_rotations": 63,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 245,
+      "gates_out": 12771,
+      "cx": 99,
+      "t_like": 4911,
+      "inexact_rotations": 108,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 354,
+      "gates_out": 19504,
+      "cx": 143,
+      "t_like": 7494,
+      "inexact_rotations": 165,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 632,
+      "gates_out": 36531,
+      "cx": 255,
+      "t_like": 14056,
+      "inexact_rotations": 315,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 990,
+      "gates_out": 54243,
+      "cx": 399,
+      "t_like": 20868,
+      "inexact_rotations": 513,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 2214,
+      "gates_out": 107499,
+      "cx": 891,
+      "t_like": 41304,
+      "inexact_rotations": 1197,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_64.qasm",
+      "qubits": 64,
+      "gates_in": 5478,
+      "gates_out": 249515,
+      "cx": 2203,
+      "t_like": 95800,
+      "inexact_rotations": 3021,
+      "exact": false
+    },
+    {
+      "file": "qftentangled_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 156,
+      "gates_out": 7464,
+      "cx": 63,
+      "t_like": 2880,
+      "inexact_rotations": 63,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 225,
+      "gates_out": 11318,
+      "cx": 86,
+      "t_like": 4285,
+      "inexact_rotations": 94,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 336,
+      "gates_out": 18094,
+      "cx": 130,
+      "t_like": 6861,
+      "inexact_rotations": 151,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 617,
+      "gates_out": 35486,
+      "cx": 240,
+      "t_like": 13517,
+      "inexact_rotations": 298,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 971,
+      "gates_out": 55378,
+      "cx": 380,
+      "t_like": 21054,
+      "inexact_rotations": 492,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 2236,
+      "gates_out": 114888,
+      "cx": 882,
+      "t_like": 43668,
+      "inexact_rotations": 1195,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_64.qasm",
+      "qubits": 64,
+      "gates_in": 5630,
+      "gates_out": 274745,
+      "cx": 2226,
+      "t_like": 104151,
+      "inexact_rotations": 3085,
+      "exact": false
+    },
+    {
+      "file": "qpeexact_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 147,
+      "gates_out": 6289,
+      "cx": 56,
+      "t_like": 2395,
+      "inexact_rotations": 52,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 236,
+      "gates_out": 12167,
+      "cx": 90,
+      "t_like": 4609,
+      "inexact_rotations": 101,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 343,
+      "gates_out": 18571,
+      "cx": 132,
+      "t_like": 7066,
+      "inexact_rotations": 156,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 617,
+      "gates_out": 36210,
+      "cx": 240,
+      "t_like": 13769,
+      "inexact_rotations": 302,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 971,
+      "gates_out": 55913,
+      "cx": 380,
+      "t_like": 21280,
+      "inexact_rotations": 496,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_32.qasm",
+      "qubits": 32,
+      "gates_in": 2238,
+      "gates_out": 115674,
+      "cx": 882,
+      "t_like": 43944,
+      "inexact_rotations": 1201,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_64.qasm",
+      "qubits": 64,
+      "gates_in": 5630,
+      "gates_out": 274997,
+      "cx": 2226,
+      "t_like": 104366,
+      "inexact_rotations": 3089,
+      "exact": false
+    },
+    {
+      "file": "qpeinexact_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 149,
+      "gates_out": 7031,
+      "cx": 56,
+      "t_like": 2673,
+      "inexact_rotations": 58,
+      "exact": false
+    },
+    {
+      "file": "qwalk_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 8744,
+      "gates_out": 188154,
+      "cx": 3666,
+      "t_like": 71064,
+      "inexact_rotations": 1440,
+      "exact": false
+    },
+    {
+      "file": "qwalk_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 4436,
+      "gates_out": 116904,
+      "cx": 1938,
+      "t_like": 44112,
+      "inexact_rotations": 912,
+      "exact": false
+    },
+    {
+      "file": "rg_qft_multiplier_indep_12.qasm",
+      "qubits": 12,
+      "gates_in": 823,
+      "gates_out": 29523,
+      "cx": 376,
+      "t_like": 11274,
+      "inexact_rotations": 245,
+      "exact": false
+    },
+    {
+      "file": "rg_qft_multiplier_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 1773,
+      "gates_out": 67951,
+      "cx": 840,
+      "t_like": 25888,
+      "inexact_rotations": 568,
+      "exact": false
+    },
+    {
+      "file": "rg_qft_multiplier_indep_20.qasm",
+      "qubits": 20,
+      "gates_in": 3225,
+      "gates_out": 129296,
+      "cx": 1572,
+      "t_like": 49131,
+      "inexact_rotations": 1083,
+      "exact": false
+    },
+    {
+      "file": "rg_qft_multiplier_indep_8.qasm",
+      "qubits": 8,
+      "gates_in": 273,
+      "gates_out": 8892,
+      "cx": 120,
+      "t_like": 3382,
+      "inexact_rotations": 72,
+      "exact": false
+    },
+    {
+      "file": "vbe_ripple_carry_adder_indep_10.qasm",
+      "qubits": 10,
+      "gates_in": 20,
+      "gates_out": 160,
+      "cx": 70,
+      "t_like": 70,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "vbe_ripple_carry_adder_indep_13.qasm",
+      "qubits": 13,
+      "gates_in": 28,
+      "gates_out": 224,
+      "cx": 98,
+      "t_like": 98,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "vbe_ripple_carry_adder_indep_16.qasm",
+      "qubits": 16,
+      "gates_in": 36,
+      "gates_out": 288,
+      "cx": 126,
+      "t_like": 126,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "vbe_ripple_carry_adder_indep_19.qasm",
+      "qubits": 19,
+      "gates_in": 44,
+      "gates_out": 352,
+      "cx": 154,
+      "t_like": 154,
+      "inexact_rotations": 0,
+      "exact": true
+    },
+    {
+      "file": "vbe_ripple_carry_adder_indep_7.qasm",
+      "qubits": 7,
+      "gates_in": 12,
+      "gates_out": 96,
+      "cx": 42,
+      "t_like": 42,
+      "inexact_rotations": 0,
+      "exact": true
+    }
+  ],
+  "skipped": []
+}
